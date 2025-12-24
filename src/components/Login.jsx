@@ -1,5 +1,12 @@
-function Login() {
-  return <h2>Login Page</h2>;
-}
+function Login() {  
 
+
+    return (
+        <div>
+         <h2>Login Component</h2>
+        </div>
+    );
+
+}
 export default Login;
+
